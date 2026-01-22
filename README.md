@@ -1,4 +1,4 @@
-# Simple Calculator Project
+# Проект калькулятор
 
 Простой калькулятор, реализованный с соблюдением принципов **KISS** (Keep It Simple, Stupid) и **YAGNI** (You Ain't Gonna Need It).
 
